@@ -8,17 +8,6 @@
 
     <!-- Sidebar -->
     <div class="sidebar">
-      <!-- SidebarSearch Form -->
-      <div class="form-inline mt-2">
-        <div class="input-group" data-widget="sidebar-search">
-          <input class="form-control form-control-sidebar" type="search" placeholder="Search" aria-label="Search">
-          <div class="input-group-append">
-            <button class="btn btn-sidebar">
-              <i class="fas fa-search fa-fw"></i>
-            </button>
-          </div>
-        </div>
-      </div>
 
       <!-- Sidebar Menu -->
       <nav class="mt-2">
@@ -34,13 +23,19 @@
 
           <li class="nav-header">SUPER ADMIN</li>
           <li class="nav-item">
-            <a href="#" class="nav-link">
+            <a href="#" class="nav-link @yield('menuSuperadminUser')">
+              <i class="nav-icon fas fa-user"></i>
+              <p>User</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link @yield('menuSuperadminKategori')">
               <i class="nav-icon fas fa-list"></i>
               <p>Kategori</p>
             </a>
           </li>
           <li class="nav-item">
-            <a href="#" class="nav-link">
+            <a href="#" class="nav-link @yield('menuSuperadminBarang')">
               <i class="nav-icon fas fa-warehouse"></i>
               <p>Barang</p>
             </a>
@@ -48,7 +43,7 @@
 
           <li class="nav-header">ADMIN</li>
           <li class="nav-item">
-            <a href="#" class="nav-link">
+            <a href="#" class="nav-link @yield('menuAdminBarang')">
               <i class="nav-icon fas fa-warehouse"></i>
               <p>Barang</p>
             </a>
