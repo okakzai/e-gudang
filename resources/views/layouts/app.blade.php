@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +8,7 @@
   <link rel="icon" type="image/png" href="{{ asset('img/majuappz-favicon.png') }}">
   
   @include('layouts.style')
+  @livewireStyles
 </head>
 <body class="hold-transition sidebar-mini">
 <!-- Site wrapper -->
@@ -19,5 +20,6 @@
 </div>
 <!-- ./wrapper -->
 @include('layouts.script')
+@livewireScripts
 </body>
 </html>
