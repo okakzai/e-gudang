@@ -31,7 +31,7 @@
           </div>
         </div>
         <div class="card-body">
-          Isi
+          @yield('title')
         </div>
         <!-- /.card-body -->
       </div>

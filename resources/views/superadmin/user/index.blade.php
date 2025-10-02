@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title','User')
+@section('title','Data User')
 @section('menuSuperadminUser','active')
 @section('content')
     @livewire('superadmin.user.index')
