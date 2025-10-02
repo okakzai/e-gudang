@@ -23,19 +23,19 @@
 
           <li class="nav-header">SUPER ADMIN</li>
           <li class="nav-item">
-            <a href="{{ route('superadmin.user.list') }}" class="nav-link @yield('menuSuperadminUser')">
+            <a wire:navigate href="{{ route('superadmin.user.list') }}" class="nav-link @yield('menuSuperadminUser')">
               <i class="nav-icon fas fa-user"></i>
               <p>User</p>
             </a>
           </li>
           <li class="nav-item">
-            <a href="{{ route('superadmin.kategori.list') }}" class="nav-link @yield('menuSuperadminKategori')">
+            <a wire:navigate href="{{ route('superadmin.kategori.list') }}" class="nav-link @yield('menuSuperadminKategori')">
               <i class="nav-icon fas fa-list"></i>
               <p>Kategori</p>
             </a>
           </li>
           <li class="nav-item">
-            <a href="{{ route('superadmin.barang.list') }}" class="nav-link @yield('menuSuperadminBarang')">
+            <a wire:navigate href="{{ route('superadmin.barang.list') }}" class="nav-link @yield('menuSuperadminBarang')">
               <i class="nav-icon fas fa-warehouse"></i>
               <p>Barang</p>
             </a>
