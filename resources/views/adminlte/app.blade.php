@@ -7,19 +7,19 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="{{ asset('img/majuappz-favicon.png') }}">
   
-  @include('layouts.style')
+  @include('adminlte.style')
   @livewireStyles
 </head>
 <body class="hold-transition sidebar-mini">
 <!-- Site wrapper -->
 <div class="wrapper">
-  @include('layouts.navbar')
-  @include('layouts.sidebar')
+  @include('adminlte.navbar')
+  @include('adminlte.sidebar')
   @yield('content')
-  @include('layouts.footer')
+  @include('adminlte.footer')
 </div>
 <!-- ./wrapper -->
-@include('layouts.script')
+@include('adminlte.script')
 @livewireScripts
 </body>
 </html>
