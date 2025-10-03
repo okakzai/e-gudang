@@ -1,4 +1,4 @@
-@extends('adminlte.app')
+@extends('adminlte3.app')
 
 @section('title','Data Barang')
 @section('menuSuperadminBarang','active')
