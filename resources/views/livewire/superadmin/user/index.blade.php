@@ -31,7 +31,39 @@
           </div>
         </div>
         <div class="card-body">
-          @yield('title')
+          <div class="table-responsive">
+            <table class="table table-bordered">
+              <thead>
+                <tr class="text-center">
+                  <th class="text-left">No.</th>
+                  <th class="text-left">Nama</th>
+                  <th>Email</th>
+                  <th>Role</th>
+                  <th class="text-center"><i class="fas fa-cog"></i></th>
+                </tr>
+              </thead>
+              <tbody>
+                @foreach ($user as $item)
+                  <tr class="text-center">
+                    <td class="text-left">{{ $loop->iteration }}.</td>
+                    <td class="text-left">{{ $item->nama }}</td>
+                    <td>{{ $item->email }}</td>
+                    <td>
+                      @if ($item->role=='Super Admin')
+                        <span class="badge badge-info">{{ $item->role }}</span>  
+                      @else
+                        <span class="badge badge-success">{{ $item->role }}</span>  
+                      @endif
+                    </td>
+                    <td>
+                      <button class="btn btn-sm btn-warning"><i class="fas fa-edit"></i></button>
+                      <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i></button>
+                    </td>
+                  </tr>
+                @endforeach
+              </tbody>
+            </table>
+          </div>
         </div>
         <!-- /.card-body -->
       </div>
